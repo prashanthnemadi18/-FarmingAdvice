@@ -1,0 +1,20 @@
+{
+  "Maize": {
+    "file": "frontend/static/images/crops/maize.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Starr-080914-9924-Zea mays-cob forming-Makawao-Maui (24807626782).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Starr-080914-9924-Zea_mays-cob_forming-Makawao-Maui_%2824807626782%29.jpg/960px-Starr-080914-9924-Zea_mays-cob_forming-Makawao-Maui_%2824807626782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "Soybean": {
+    "file": "frontend/static/images/crops/soybean.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Closeup of Soybean Pods (10060024824).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Closeup_of_Soybean_Pods_%2810060024824%29.jpg/960px-Closeup_of_Soybean_Pods_%2810060024824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "Sugarcane": {
+    "file": "frontend/static/images/crops/sugarcane.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Starr-060416-7681-Saccharum officinarum-remnant in abandoned field-Paia-Maui (24835414866).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Starr-060416-7681-Saccharum_officinarum-remnant_in_abandoned_field-Paia-Maui_%2824835414866%29.jpg/960px-Starr-060416-7681-Saccharum_officinarum-remnant_in_abandoned_field-Paia-Maui_%2824835414866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+}
